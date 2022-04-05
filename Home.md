@@ -1,0 +1,10 @@
+# Welcome to Group 19's wiki page, this page is designed for Agile projects S1- 2022
+
+## Group Members
+
+The group 19 members are:
+* Greg
+* Brenda
+
+
+
