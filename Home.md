@@ -6,5 +6,6 @@ The group 19 members are:
 * Greg
 * Brenda
 
+[Resource List](https://github.com/brenda-byten/ITPM5-Assigment)
 
 
